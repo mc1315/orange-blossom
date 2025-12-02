@@ -1,0 +1,176 @@
+/* Form Styling */
+
+section {
+    text-align: center;
+    width: 1000px;
+    margin: auto;
+    padding: 25px;
+}
+
+input {
+    padding: 7px;
+    margin: 7px;
+    border-radius: 5px;
+    border: 1px solid #f2a363;
+    background-color: #ffefe2;
+    font-weight: bold;
+}
+
+label {
+    margin: 7px;
+    font-weight: bold;
+}
+
+
+/* Page Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: #fff7f0;
+}
+
+
+/* Header */
+
+header {
+    background-color: #ffefe2;
+    padding-bottom: 25px;
+}
+
+.main-logo {
+    display: block;
+    width: 300px;
+    margin: auto;
+    padding: 45px 0;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    width: 500px;
+    margin: auto;
+}
+
+h4 a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: large;
+    letter-spacing: 1px;
+    color: #ed8731;
+}
+
+/* Footer */
+
+footer {
+    background-color: #3f4a39;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+footer nav {
+    text-align: right;
+    font-size: x-large;
+    display: flex;
+    flex-direction: column;
+    align-content: space-between;
+}
+
+footer a {
+    color: #fff7f0;
+}
+
+footer h6 {
+    padding-top: 10px;
+}
+
+/* Images */
+
+.hero-image {
+    display: block;
+    width: 100%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+#no-t-padding {
+    padding: 0;
+    padding-bottom: 40px;
+} 
+
+#no-b-padding {
+    padding: 0;
+    padding-top: 40px;
+}
+
+.footer-logo:hover {
+    border: 2px solid #fff7f0;
+    border-radius: 10px;
+}
+
+.image-links a {
+    padding: 35px 15px 15px 15px;
+    text-decoration: none;
+}
+
+.image-links img {
+    width: 60px;
+}
+
+/* Layouts */
+
+.main-padding {
+    padding: 25px 0;
+}
+
+p, li {
+    line-height: 2em;
+}
+
+h2, h3 {
+    padding: 15px;
+}
+
+ul li {
+    list-style-type: none;
+}
+
+a {
+    color: #3f4a39;
+}
+
+.bold-link {
+    text-decoration: none;
+    font-weight: bold;
+    color: #3f4a39;
+}
+
+.fullpage-image {
+    text-align: center;
+    padding: 15px 0;
+}
+
+.menus {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-evenly;
+    text-align: center;
+    padding: 45px 0;
+}
+
+.menus img {
+    width: 400px;
+}
+
+.submit:hover {
+    background-color: #f2a363;
+}
+
+a:hover {
+    text-decoration: underline;
+}
